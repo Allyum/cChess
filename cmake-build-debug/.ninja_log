@@ -1,0 +1,14 @@
+# ninja log v6
+4	285	7732273756052959	build.ninja	ffff4757a96ac57f
+31	79	7634705694203212	CMakeFiles/untitled.dir/piece.c.obj	38cb2050176e3c84
+25	88	7634705694139103	CMakeFiles/untitled.dir/main.c.obj	3c1d0982fd697b42
+6	83	7634705993259763	CMakeFiles/untitled.dir/board.c.obj	af91d010f478406c
+4	68	7634710075440797	CMakeFiles/untitled.dir/turn.c.obj	b8218bf2b653a972
+4	90	7634711301013144	CMakeFiles/untitled.dir/moves.c.obj	e7a6f5d85eb01da8
+90	162	7634711301876573	untitled.exe	46bd395c8bd73031
+26	82	7732273787752545	CMakeFiles/untitled.dir/piece.c.obj	511ba48c2a52a72
+17	93	7732273787662704	CMakeFiles/untitled.dir/main.c.obj	4463addddf54e368
+29	104	7732273787782539	CMakeFiles/untitled.dir/turn.c.obj	697ee3f6ba11ca3d
+33	121	7732273787832544	CMakeFiles/untitled.dir/moves.c.obj	f01b30f260d18b98
+17	86	7732273891490843	CMakeFiles/untitled.dir/board.c.obj	5f525ff44aa3e112
+87	209	7732273892180852	untitled.exe	46bd395c8bd73031
